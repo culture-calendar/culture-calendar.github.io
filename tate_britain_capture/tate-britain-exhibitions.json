@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-22",
+  "capturedAt": "2026-11-29",
   "items": [
     {
       "title": "Sonia Boyce",
@@ -10,6 +10,19 @@
       "city": "London",
       "source_url": "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce",
       "external_id": "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce",
+      "description": "Tate Britain, London",
+      "importance_score": 14,
+      "_misses": 0
+    },
+    {
+      "title": "Art Now: Clara Hastrup",
+      "date_start": "2026-12-04",
+      "date_label": "4 Dec 2026 – 16 May 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Tate Britain",
+      "city": "London",
+      "source_url": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
+      "external_id": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
       "description": "Tate Britain, London",
       "importance_score": 14,
       "_misses": 0

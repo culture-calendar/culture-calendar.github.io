@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-22",
+  "capturedAt": "2026-11-29",
   "items": [
     {
       "title": "Amedeo Modigliani",
@@ -10,17 +10,6 @@
       "upcoming": false,
       "date_start": "2027-05-10",
       "date_label": "May 10 – Aug 6, 2027",
-      "date_precision": "exact"
-    },
-    {
-      "title": "Constantin Brancusi",
-      "venue_or_platform": "Pace Gallery",
-      "city": "New York",
-      "source_url": "https://www.pacegallery.com/exhibitions/constantin-brancusi",
-      "external_id": "https://www.pacegallery.com/exhibitions/constantin-brancusi",
-      "upcoming": false,
-      "date_start": "2026-11-25",
-      "date_label": "Nov 25, 2026 – Jan 30, 2027",
       "date_precision": "exact"
     }
   ]

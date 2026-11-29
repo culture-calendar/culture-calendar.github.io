@@ -1,21 +1,6 @@
 {
-  "capturedAt": "2026-11-24",
+  "capturedAt": "2026-11-29",
   "items": [
-    {
-      "title": "“Divertimento”: string trios by Mozart and Beethoven",
-      "category": "music",
-      "date_start": "2026-11-28",
-      "date_end": null,
-      "date_label": "Nov 28, 2026",
-      "date_precision": "exact",
-      "venue_or_platform": "Bargemusic",
-      "city": "New York",
-      "source_url": "https://www.bargemusic.org/concert/divertimento-string-trios-by-mozart-and-beethoven/",
-      "external_id": "bargemusic:8093",
-      "description": "Bargemusic, Brooklyn",
-      "importance_score": 14,
-      "_misses": 0
-    },
     {
       "title": "“Divertimento”: String Trios of Mozart and Beethoven",
       "category": "music",
