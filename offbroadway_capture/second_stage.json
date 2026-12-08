@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Work of Devotion",
+      "category": "theatre",
+      "date_start": "2027-02-01",
+      "date_end": null,
+      "date_label": "Begins February 2027",
+      "date_precision": "month",
+      "venue_or_platform": "Second Stage Theater",
+      "city": "New York",
+      "source_url": "https://2st.com/shows/work-of-devotion",
+      "external_id": "second_stage:/shows/work-of-devotion",
+      "description": "Second Stage Theater. Begins February 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Gloria",
+      "category": "theatre",
+      "date_start": "2027-03-01",
+      "date_end": null,
+      "date_label": "Begins March 2027",
+      "date_precision": "month",
+      "venue_or_platform": "Second Stage Theater",
+      "city": "New York",
+      "source_url": "https://2st.com/shows/gloria",
+      "external_id": "second_stage:/shows/gloria",
+      "description": "Second Stage Theater. Begins March 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "How to Roll a Blunt",
+      "category": "theatre",
+      "date_start": "2027-04-01",
+      "date_end": null,
+      "date_label": "Begins April 2027",
+      "date_precision": "month",
+      "venue_or_platform": "Second Stage Theater",
+      "city": "New York",
+      "source_url": "https://2st.com/shows/how-to-roll-a-blunt",
+      "external_id": "second_stage:/shows/how-to-roll-a-blunt",
+      "description": "Second Stage Theater. Begins April 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "The Stand In",
+      "category": "theatre",
+      "date_start": "2027-01-30",
+      "date_end": "2027-02-28",
+      "date_label": "Jan 30 – Feb 28, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "WP Theater",
+      "city": "New York",
+      "source_url": "https://wptheater.org/show/the-stand-in/",
+      "external_id": "wp_theater:/show/the-stand-in",
+      "description": "WP Theater. Jan 30 – Feb 28, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "You Seem Sad",
+      "category": "theatre",
+      "date_start": "2027-04-03",
+      "date_end": "2027-05-02",
+      "date_label": "Apr 3 – May 2, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "WP Theater",
+      "city": "New York",
+      "source_url": "https://wptheater.org/show/you-seem-sad/",
+      "external_id": "wp_theater:/show/you-seem-sad",
+      "description": "WP Theater. Apr 3 – May 2, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Clubbed Thumb's The Family Dog",
+      "category": "theatre",
+      "date_start": "2027-02-09",
+      "date_end": "2027-03-06",
+      "date_label": "Feb 9 – Mar 6, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "New York Theatre Workshop",
+      "city": "New York",
+      "source_url": "https://www.nytw.org/show/the-family-dog/",
+      "external_id": "nytw:/show/the-family-dog",
+      "description": "New York Theatre Workshop. Feb 9 – Mar 6, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Grief Eater Near North Bender",
+      "category": "theatre",
+      "date_start": "2027-01-21",
+      "date_end": "2027-03-21",
+      "date_label": "Jan 21 – Mar 21, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "New York Theatre Workshop",
+      "city": "New York",
+      "source_url": "https://www.nytw.org/show/the-grief-eater-near-north-bender/",
+      "external_id": "nytw:/show/the-grief-eater-near-north-bender",
+      "description": "New York Theatre Workshop. Jan 21 – Mar 21, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Blood Be Sweet",
+      "category": "theatre",
+      "date_start": "2027-04-21",
+      "date_end": "2027-05-30",
+      "date_label": "Apr 21 – May 30, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "New York Theatre Workshop",
+      "city": "New York",
+      "source_url": "https://www.nytw.org/show/blood-be-sweet/",
+      "external_id": "nytw:/show/blood-be-sweet",
+      "description": "New York Theatre Workshop. Apr 21 – May 30, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

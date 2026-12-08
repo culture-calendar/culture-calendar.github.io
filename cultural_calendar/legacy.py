@@ -4721,6 +4721,36 @@ def dedupe_theatre(conn: sqlite3.Connection) -> None:
             drop.append(loser)
         else:
             best[key] = (rank, row["id"])
+    # Second pass (Dec 2026, Off-Broadway house sources): the same production dated differently
+    # by two sources (first performance vs opening night, a co-production listed by both houses,
+    # "Clubbed Thumb's The Family Dog" vs "The Family Dog"). Same or contained title, starts
+    # within 60 days (or either undated) -> keep the better-ranked row. House rows rank after
+    # the aggregators, which carry opening nights and credits.
+    from .theatre_houses import BY_ID as _houses   # lazy: theatre_houses imports this module
+    dropped = set(drop)
+    survivors = [r for r in rows if r["id"] not in dropped]
+    ranked = sorted(survivors, key=lambda r: (priority.get(r["source_id"], 9), r["id"]))
+    kept: list[tuple[str, str | None, bool]] = []
+    for row in ranked:
+        title = normalized_dedupe_title(row["title"])
+        start = row["date_start"]
+        house = row["source_id"] in _houses
+        duplicate = False
+        for k_title, k_start, k_house in kept:
+            short, long_ = sorted((title, k_title), key=len)
+            if len(short) < 6 or short not in long_:
+                continue
+            # Two house rows: only a co-production listed by both (same dates) — two different
+            # Hamlets at two houses the same season must survive.
+            window = 14 if (house and k_house) else 60
+            if start is None or k_start is None or \
+                    abs((dt.date.fromisoformat(start) - dt.date.fromisoformat(k_start)).days) <= window:
+                duplicate = True
+                break
+        if duplicate:
+            drop.append(row["id"])
+        else:
+            kept.append((title, start, house))
     for item_id in drop:
         conn.execute("delete from items where id = ?", (item_id,))
     conn.commit()

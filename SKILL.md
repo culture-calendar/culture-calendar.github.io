@@ -155,7 +155,7 @@ Netflix's *One Hundred Years of Solitude* gets in; foreign reality and broadcast
 ## Theatre
 
 **Broadway** comes from two sources, deduped by `dedupe_theatre` (priority
-`broadway_org > ibdb > playbill_broadway > bam`):
+`broadway_org > ibdb > playbill_broadway > playbill_offbroadway > bam > pac > shed > armory > houses`):
 
 - `broadway_org` is canonical for opening dates but is a near-term "now playing / on sale"
   list. Follow its detail pages; store First Preview / Opening / Closing dates; use Opening as
@@ -171,8 +171,45 @@ the past = a carried-over run, not upcoming — e.g. Chess opened Nov 2025).
 `CARRIED_OVER_BROADWAY_TITLES` (Wicked, Hamilton, The Lion King, Chicago, Aladdin, Hadestown,
 The Book of Mormon, Operation Mincemeat, Titaníque, …) is only a backstop.
 
-**Off-Broadway** is hybrid: the Playbill Off-Broadway aggregator for breadth plus
-reliably-fetchable flagship institutions (currently BAM).
+**Off-Broadway** is the Playbill Off-Broadway aggregator plus the houses' own sites. Playbill
+only lists about two months ahead (Dec 2026: eight shows, the last opening Feb 2), so a show
+announced for late winter or spring — Man to Man at the Lortel — never reached the calendar.
+No dated aggregator exists (offbroadway.com is a poster reel; BroadwayWorld is news plus running
+shows), so `cultural_calendar/theatre_houses.py` reads 32 houses directly:
+
+- **One generic importer, one `House` entry per venue.** `mode="pages"` fetches the house's
+  season/listing page (plus `extra` pages and linked `season` pages one level down), follows
+  show links matching `link`, takes each page's og:title/h1 as the title (`clean_title` drops
+  the house name, bylines, trailing dates, ALL CAPS) and reads the run stated just after the
+  title (`run_after_title` → `parse_run`). `mode="wp"` (the Lortel) reads the WordPress pages
+  feed and keeps a page only when its run is followed by `venue_after` ("Lucille Lortel
+  Theatre"), which leaves out streaming readings.
+- **`parse_run`** knows "Feb 21 – Apr 18, 2027", "December 1-15, 2026", "Jan 13-24, ’27",
+  Signature's "02.16.27–03.28.27", year-less ranges (nearest year; a guessed-year run over 180
+  days is distrusted, any run over 400 days rejected), "Performances/Previews begin <date | Month
+  YYYY | Spring YYYY>", and an "Opening night" date inside the run, which becomes the row's date.
+- **`_item` filters:** one-night runs (events), titles matching `_NOT_A_PRODUCTION` (galas,
+  readings, classes, showcases…), and anything starting before today + `lead_days`. TFANA and
+  the New Group state the *remaining* run of a show in previews, so they use `lead_days=7`.
+  City Center routes dance bookings (`dance` regex) to category `ballet`.
+- **Dedupe.** `dedupe_theatre` has a second pass: contained titles ("Clubbed Thumb's The Family
+  Dog" vs "The Family Dog") starting within 60 days of each other — or either undated — are one
+  production, and the better-ranked source wins (aggregators outrank houses: they carry opening
+  nights and credits). Between two *house* rows the window is 14 days, so a co-production listed
+  by both houses merges but two Hamlets in one season don't.
+- **The Public** (with the Delacorte / Free Shakespeare in the Park) is Cloudflare-walled to
+  every script, so it is `captured=True`: `offbroadway_capture/public_theater.json` is refreshed
+  in the monthly browser session (capture/README.md). Every other house's cache is refreshed by
+  the weekly run.
+- **Covered elsewhere:** the Mitzi Newhouse (via LCT), City Center Stage II (via MTC and City
+  Center), Park Avenue Armory, PAC NYC and BAM (their own sources).
+- **Not covered, and why (Dec 2026):** Minetta Lane (no listing of its own; Audible's theater
+  page lists nothing), The Flea (its calendar lists nothing upcoming), Rattlestick (renovating),
+  Astor Place (Blue Man only — an open run), Westside, New World Stages and the SoHo Playhouse
+  (commercial running shows, which Playbill covers), and La MaMa, the Kitchen, Keen, York,
+  Japan Society and the Bushwick Starr (not added: small, JavaScript-only or mostly
+  non-theatre). Add a house by appending a `House(...)` entry and a `sources.json` row, then run
+  `--source <id>` and read what it finds.
 
 - Admit a Playbill Off-Broadway card only with a future **opening or preview** date. A card
   showing only `Closes …` is still-running — skip it. Never read an opening date off a closing

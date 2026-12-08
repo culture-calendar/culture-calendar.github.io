@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Where We Meet",
+      "category": "theatre",
+      "date_start": "2027-01-13",
+      "date_end": "2027-02-13",
+      "date_label": "Jan 13 – Feb 13, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Ars Nova",
+      "city": "New York",
+      "source_url": "https://arsnovanyc.com/events/wherewemeet/",
+      "external_id": "ars_nova:/events/wherewemeet",
+      "description": "Ars Nova. Jan 13 – Feb 13, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

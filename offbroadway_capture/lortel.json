@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Man to Man",
+      "category": "theatre",
+      "date_start": "2027-02-21",
+      "date_end": "2027-04-18",
+      "date_label": "Feb 21 – Apr 18, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Lucille Lortel Theatre",
+      "city": "New York",
+      "source_url": "https://lortel.org/man-to-man/",
+      "external_id": "lortel:/man-to-man",
+      "description": "Lucille Lortel Theatre. Feb 21 – Apr 18, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

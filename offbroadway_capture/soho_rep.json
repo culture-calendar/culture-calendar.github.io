@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Horsegirl & Cowdaddy",
+      "category": "theatre",
+      "date_start": "2027-02-23",
+      "date_end": "2027-03-21",
+      "date_label": "Feb 23 – Mar 21, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Soho Rep",
+      "city": "New York",
+      "source_url": "https://sohorep.org/shows/horsegirl-cowdaddy/",
+      "external_id": "soho_rep:/shows/horsegirl-cowdaddy",
+      "description": "Soho Rep. Feb 23 – Mar 21, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Feast for the Dead",
+      "category": "theatre",
+      "date_start": "2027-05-26",
+      "date_end": "2027-06-20",
+      "date_label": "May 26 – Jun 20, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Soho Rep",
+      "city": "New York",
+      "source_url": "https://sohorep.org/shows/feast-for-the-dead/",
+      "external_id": "soho_rep:/shows/feast-for-the-dead",
+      "description": "Soho Rep. May 26 – Jun 20, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

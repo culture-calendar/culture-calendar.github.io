@@ -1,10 +1,32 @@
 # Cultural Calendar Handover
 
-Last updated: 2026-11-24
+Last updated: 2026-12-08
 
 ---
 
-## CURRENT STATE — 2026-11-24 (read this first; the 2026-10-03 section below still holds)
+## CURRENT STATE — 2026-12-08 (read this first; the 2026-11-24 section below still holds)
+
+### Off-Broadway houses added (Dec 8)
+Henry noticed Man to Man (Lucille Lortel Theatre, from Feb 21, 2027) was missing. Cause: the
+Playbill Off-Broadway listing only reaches about two months out, and no dated aggregator exists.
+Fix: `cultural_calendar/theatre_houses.py`, one generic importer configured per house, covering
+32 houses (Lortel, Playwrights Horizons, NYTW, Signature, MTC, Atlantic, Second Stage,
+Roundabout, LCT, TFANA, St. Ann's, Vineyard, New Group, CSC, MCC, Soho Rep, Irish Rep, Primary
+Stages, WP, NBT, Mint, Transport Group, HERE, PS122, Clubbed Thumb, Ars Nova, City Center, 59E59,
+TheaterLab, Cherry Lane, Daryl Roth, the Public). Caches live in `offbroadway_capture/`.
+The Public (and the Delacorte) is walled, so it joined `BROWSER_CAPTURED`; the monthly browser
+session now refreshes seven fixtures. `dedupe_theatre` gained a fuzzy second pass so a show
+listed by Playbill and by its house appears once. The design, the date grammar, and the list
+of houses not covered (and why) are in SKILL.md → Theatre. The new sources add about 3.5 minutes
+to a full run. Tests: `tests/test_theatre_houses.py`; 99 pass.
+
+### Open items (Dec 8)
+- Watch the first weekly GitHub run for houses that refuse GitHub's runners (status "stale",
+  "fetch blocked"). If one works from home, add it to `MAC_REFRESHED`.
+- Daryl Roth and the New Group returned "0 upcoming" on Dec 8 (quiet, not broken).
+- Shakespeare in the Park 2027 is listed as "Summer 2027" until the Public posts dates.
+
+## CURRENT STATE — 2026-11-24 (the 2026-10-03 section below still holds)
 
 **Status:** all sources healthy. The `refresh-alert` issue (#2) closed itself after the Nov 24
 GitHub run, and the site redeployed. 90 tests pass.

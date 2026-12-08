@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "King Lear",
+      "category": "theatre",
+      "date_start": "2027-02-28",
+      "date_end": "2027-03-28",
+      "date_label": "Feb 28 – Mar 28, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Polonsky Shakespeare Center",
+      "city": "New York",
+      "source_url": "https://tfana.org/events/king-lear-2027-02-28-1234-pm",
+      "external_id": "tfana:/events/king-lear-2027-02-28-1234-pm",
+      "description": "Theatre for a New Audience. Feb 28 – Mar 28, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

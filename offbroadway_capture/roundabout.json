@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Mix and Master",
+      "category": "theatre",
+      "date_start": "2027-01-05",
+      "date_end": "2027-02-28",
+      "date_label": "Jan 5 – Feb 28, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Roundabout Theatre Company",
+      "city": "New York",
+      "source_url": "https://www.roundabouttheatre.org/production/2026-2027-season/mix-and-master/",
+      "external_id": "roundabout:/production/2026-2027-season/mix-and-master",
+      "description": "Roundabout Theatre Company. Jan 5 – Feb 28, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Grief Eater Near North Bender",
+      "category": "theatre",
+      "date_start": "2027-01-21",
+      "date_end": "2027-03-21",
+      "date_label": "Jan 21 – Mar 21, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Roundabout Theatre Company",
+      "city": "New York",
+      "source_url": "https://www.roundabouttheatre.org/production/2026-2027-season/the-grief-eater-near-north-bender/",
+      "external_id": "roundabout:/production/2026-2027-season/the-grief-eater-near-north-bender",
+      "description": "Roundabout Theatre Company. Jan 21 – Mar 21, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Rhinoceros",
+      "category": "theatre",
+      "date_start": "2027-04-07",
+      "date_end": "2027-06-13",
+      "date_label": "Apr 7 – Jun 13, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Roundabout Theatre Company",
+      "city": "New York",
+      "source_url": "https://www.roundabouttheatre.org/production/2026-2027-season/rhinoceros/",
+      "external_id": "roundabout:/production/2026-2027-season/rhinoceros",
+      "description": "Roundabout Theatre Company. Apr 7 – Jun 13, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

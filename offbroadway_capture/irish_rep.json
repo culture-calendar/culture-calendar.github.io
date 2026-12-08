@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Trade / The Human Voice",
+      "category": "theatre",
+      "date_start": "2027-01-13",
+      "date_end": "2027-02-21",
+      "date_label": "Jan 13 – Feb 21, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Irish Repertory Theatre",
+      "city": "New York",
+      "source_url": "https://irishrep.org/whats-on/trade-the-human-voice",
+      "external_id": "irish_rep:/whats-on/trade-the-human-voice",
+      "description": "Irish Repertory Theatre. Jan 13 – Feb 21, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Holidays at Irish Rep",
+      "category": "theatre",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-23",
+      "date_label": "Dec 12 – Dec 23, 2026",
+      "date_precision": "exact",
+      "venue_or_platform": "Irish Repertory Theatre",
+      "city": "New York",
+      "source_url": "https://irishrep.org/whats-on/holidays-at-irish-rep",
+      "external_id": "irish_rep:/whats-on/holidays-at-irish-rep",
+      "description": "Irish Repertory Theatre. Dec 12 – Dec 23, 2026",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Secret Diary of Mrs. Santa",
+      "category": "theatre",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-23",
+      "date_label": "Dec 18 – Dec 23, 2026",
+      "date_precision": "exact",
+      "venue_or_platform": "Irish Repertory Theatre",
+      "city": "New York",
+      "source_url": "https://irishrep.org/whats-on/the-secret-diary-of-mrs-santa",
+      "external_id": "irish_rep:/whats-on/the-secret-diary-of-mrs-santa",
+      "description": "Irish Repertory Theatre. Dec 18 – Dec 23, 2026",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "The Boy From Bantay",
+      "category": "theatre",
+      "date_start": "2027-01-13",
+      "date_end": "2027-01-24",
+      "date_label": "Jan 13 – Jan 24, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Theaterlab",
+      "city": "New York",
+      "source_url": "https://theaterlabnyc.com/theaterlab-presents-the-boy-from-bantay-jan-13-24-2027/",
+      "external_id": "theaterlab:/theaterlab-presents-the-boy-from-bantay-jan-13-24-2027",
+      "description": "Theaterlab. Jan 13 – Jan 24, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

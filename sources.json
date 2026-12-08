@@ -57,6 +57,262 @@
     "enabled": true
   },
   {
+    "id": "lortel",
+    "name": "Lucille Lortel Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://lortel.org/wp-json/wp/v2/pages?per_page=40&orderby=modified&order=desc&_fields=link,title,content",
+    "enabled": true
+  },
+  {
+    "id": "playwrights_horizons",
+    "name": "Playwrights Horizons",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.playwrightshorizons.org/shows",
+    "enabled": true
+  },
+  {
+    "id": "nytw",
+    "name": "New York Theatre Workshop",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.nytw.org/",
+    "enabled": true
+  },
+  {
+    "id": "signature",
+    "name": "Signature Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://signaturetheatre.org/productions/",
+    "enabled": true
+  },
+  {
+    "id": "mtc",
+    "name": "Manhattan Theatre Club",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.manhattantheatreclub.com/upcoming/",
+    "enabled": true
+  },
+  {
+    "id": "atlantic",
+    "name": "Atlantic Theater Company",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://atlantictheater.org/productions/",
+    "enabled": true
+  },
+  {
+    "id": "second_stage",
+    "name": "Second Stage Theater",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://2st.com/",
+    "enabled": true
+  },
+  {
+    "id": "roundabout",
+    "name": "Roundabout Theatre Company",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.roundabouttheatre.org/shows",
+    "enabled": true
+  },
+  {
+    "id": "lct",
+    "name": "Lincoln Center Theater",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.lct.org/shows/",
+    "enabled": true
+  },
+  {
+    "id": "tfana",
+    "name": "Theatre for a New Audience",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://tfana.org/current-season",
+    "enabled": true
+  },
+  {
+    "id": "st_anns",
+    "name": "St. Ann's Warehouse",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://stannswarehouse.org/current-season",
+    "enabled": true
+  },
+  {
+    "id": "vineyard",
+    "name": "Vineyard Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://vineyardtheatre.org/showsevents/",
+    "enabled": true
+  },
+  {
+    "id": "new_group",
+    "name": "The New Group",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://thenewgroup.org/current-season/",
+    "enabled": true
+  },
+  {
+    "id": "csc",
+    "name": "Classic Stage Company",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.classicstage.org/26-27/",
+    "enabled": true
+  },
+  {
+    "id": "mcc",
+    "name": "MCC Theater",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://mcctheater.org/tix/",
+    "enabled": true
+  },
+  {
+    "id": "soho_rep",
+    "name": "Soho Rep",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://sohorep.org/",
+    "enabled": true
+  },
+  {
+    "id": "irish_rep",
+    "name": "Irish Repertory Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://irishrep.org/whats-on",
+    "enabled": true
+  },
+  {
+    "id": "primary_stages",
+    "name": "Primary Stages",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.primarystages.org/current-season",
+    "enabled": true
+  },
+  {
+    "id": "wp_theater",
+    "name": "WP Theater",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://wptheater.org/",
+    "enabled": true
+  },
+  {
+    "id": "nbt",
+    "name": "National Black Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://nationalblacktheatre.org/",
+    "enabled": true
+  },
+  {
+    "id": "mint",
+    "name": "Mint Theater Company",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://minttheater.org/current-production/",
+    "enabled": true
+  },
+  {
+    "id": "transport_group",
+    "name": "Transport Group",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://transportgroup.org/",
+    "enabled": true
+  },
+  {
+    "id": "here_arts",
+    "name": "HERE Arts Center",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://here.org/shows",
+    "enabled": true
+  },
+  {
+    "id": "ps122",
+    "name": "Performance Space New York",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://performancespacenewyork.org/",
+    "enabled": true
+  },
+  {
+    "id": "clubbed_thumb",
+    "name": "Clubbed Thumb",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.clubbedthumb.org/",
+    "enabled": true
+  },
+  {
+    "id": "ars_nova",
+    "name": "Ars Nova",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://arsnovanyc.com/upcoming-events/",
+    "enabled": true
+  },
+  {
+    "id": "city_center",
+    "name": "New York City Center",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.nycitycenter.org/",
+    "enabled": true
+  },
+  {
+    "id": "e59",
+    "name": "59E59 Theaters",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.59e59.org/shows/",
+    "enabled": true
+  },
+  {
+    "id": "theaterlab",
+    "name": "Theaterlab",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://theaterlabnyc.com/",
+    "enabled": true
+  },
+  {
+    "id": "public_theater",
+    "name": "The Public Theater",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://publictheater.org/",
+    "enabled": true
+  },
+  {
+    "id": "cherry_lane",
+    "name": "Cherry Lane Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.cherrylanetheatre.org/",
+    "enabled": true
+  },
+  {
+    "id": "daryl_roth",
+    "name": "Daryl Roth Theatre",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://www.darylroththeatre.com/",
+    "enabled": true
+  },
+  {
     "id": "metacritic_albums",
     "name": "Metacritic Album Calendar",
     "category": "music",
@@ -290,7 +546,7 @@
   },
   {
     "id": "mam_paris",
-    "name": "Mus\u00e9e d'Art Moderne de Paris",
+    "name": "Musée d'Art Moderne de Paris",
     "category": "art",
     "type": "html",
     "url": "https://www.mam.paris.fr/en/expositions",

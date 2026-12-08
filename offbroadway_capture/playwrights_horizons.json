@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Wold Meteor",
+      "category": "theatre",
+      "date_start": "2027-03-03",
+      "date_end": "2027-03-28",
+      "date_label": "Mar 3 – Mar 28, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Playwrights Horizons",
+      "city": "New York",
+      "source_url": "https://www.playwrightshorizons.org/shows/production-history/2020s/2627/wold-meteor",
+      "external_id": "playwrights_horizons:/shows/production-history/2020s/2627/wold-meteor",
+      "description": "Playwrights Horizons. Mar 3 – Mar 28, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Annunciation",
+      "category": "theatre",
+      "date_start": "2027-04-28",
+      "date_end": "2027-05-23",
+      "date_label": "Apr 28 – May 23, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Playwrights Horizons",
+      "city": "New York",
+      "source_url": "https://www.playwrightshorizons.org/shows/production-history/2020s/2627/the-annunciation",
+      "external_id": "playwrights_horizons:/shows/production-history/2020s/2627/the-annunciation",
+      "description": "Playwrights Horizons. Apr 28 – May 23, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Feast of Rabbits",
+      "category": "theatre",
+      "date_start": "2027-05-27",
+      "date_end": "2027-07-11",
+      "date_label": "May 27 – Jul 11, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Playwrights Horizons",
+      "city": "New York",
+      "source_url": "https://www.playwrightshorizons.org/shows/production-history/2020s/2627/feast-of-rabbits",
+      "external_id": "playwrights_horizons:/shows/production-history/2020s/2627/feast-of-rabbits",
+      "description": "Playwrights Horizons. May 27 – Jul 11, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

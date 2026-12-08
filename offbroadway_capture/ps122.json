@@ -1,0 +1,80 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "The Living Ancestors",
+      "category": "theatre",
+      "date_start": "2027-01-14",
+      "date_end": "2027-01-17",
+      "date_label": "Jan 14 – Jan 17, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Performance Space New York",
+      "city": "New York",
+      "source_url": "https://performancespacenewyork.org/shows/the-living-ancestors/",
+      "external_id": "ps122:/shows/the-living-ancestors",
+      "description": "Performance Space New York. Jan 14 – Jan 17, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Chain Reaction",
+      "category": "theatre",
+      "date_start": "2027-01-25",
+      "date_end": "2027-02-05",
+      "date_label": "Jan 25 – Feb 5, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Performance Space New York",
+      "city": "New York",
+      "source_url": "https://performancespacenewyork.org/shows/chain-reaction/",
+      "external_id": "ps122:/shows/chain-reaction",
+      "description": "Performance Space New York. Jan 25 – Feb 5, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Montaña de Raiz",
+      "category": "theatre",
+      "date_start": "2027-03-10",
+      "date_end": "2027-03-12",
+      "date_label": "Mar 10 – Mar 12, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Performance Space New York",
+      "city": "New York",
+      "source_url": "https://performancespacenewyork.org/shows/montana-de-raiz/",
+      "external_id": "ps122:/shows/montana-de-raiz",
+      "description": "Performance Space New York. Mar 10 – Mar 12, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Performance Girl New York",
+      "category": "theatre",
+      "date_start": "2027-02-26",
+      "date_end": "2027-03-12",
+      "date_label": "Feb 26 – Mar 12, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Performance Space New York",
+      "city": "New York",
+      "source_url": "https://performancespacenewyork.org/shows/performance-girl-new-york/",
+      "external_id": "ps122:/shows/performance-girl-new-york",
+      "description": "Performance Space New York. Feb 26 – Mar 12, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Dark Fringe",
+      "category": "theatre",
+      "date_start": "2027-04-29",
+      "date_end": "2027-06-01",
+      "date_label": "Apr 29 – Jun 1, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Performance Space New York",
+      "city": "New York",
+      "source_url": "https://performancespacenewyork.org/shows/dark-fringe-jules-gimbrone/",
+      "external_id": "ps122:/shows/dark-fringe-jules-gimbrone",
+      "description": "Performance Space New York. Apr 29 – Jun 1, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

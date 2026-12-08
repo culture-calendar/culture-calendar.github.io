@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Aasif Mandvi: A Work in Progress",
+      "category": "theatre",
+      "date_start": "2027-01-09",
+      "date_end": "2027-02-06",
+      "date_label": "Jan 9 – Feb 6, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Primary Stages",
+      "city": "New York",
+      "source_url": "https://www.primarystages.org/aasif-mandvi-a-work-in-progress",
+      "external_id": "primary_stages:/aasif-mandvi-a-work-in-progress",
+      "description": "Primary Stages. Jan 9 – Feb 6, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Baby Shower Katie",
+      "category": "theatre",
+      "date_start": "2027-02-27",
+      "date_end": "2027-04-11",
+      "date_label": "Feb 27 – Apr 11, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Primary Stages",
+      "city": "New York",
+      "source_url": "https://www.primarystages.org/baby-shower-katie",
+      "external_id": "primary_stages:/baby-shower-katie",
+      "description": "Primary Stages. Feb 27 – Apr 11, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

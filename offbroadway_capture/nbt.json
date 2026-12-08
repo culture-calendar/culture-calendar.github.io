@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Grass",
+      "category": "theatre",
+      "date_start": "2027-02-19",
+      "date_end": "2027-02-25",
+      "date_label": "Feb 19 – Feb 25, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "National Black Theatre",
+      "city": "New York",
+      "source_url": "https://nationalblacktheatre.org/event/grass/",
+      "external_id": "nbt:/event/grass",
+      "description": "National Black Theatre. Feb 19 – Feb 25, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

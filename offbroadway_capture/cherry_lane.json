@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Standing On The Corner",
+      "category": "theatre",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-21",
+      "date_label": "Dec 17 – Dec 21, 2026",
+      "date_precision": "exact",
+      "venue_or_platform": "Cherry Lane Theatre",
+      "city": "New York",
+      "source_url": "https://www.cherrylanetheatre.org/shows/sotc",
+      "external_id": "cherry_lane:/shows/sotc",
+      "description": "Cherry Lane Theatre. Dec 17 – Dec 21, 2026",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

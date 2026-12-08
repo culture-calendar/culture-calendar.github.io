@@ -1,0 +1,65 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Clifford Odets' Awake and Sing!",
+      "category": "theatre",
+      "date_start": "2026-12-15",
+      "date_end": null,
+      "date_label": "Begins Dec 15, 2026",
+      "date_precision": "exact",
+      "venue_or_platform": "Manhattan Theatre Club",
+      "city": "New York",
+      "source_url": "https://www.manhattantheatreclub.com/shows/2026-27-season/clifford-odets-awake-and-sing/",
+      "external_id": "mtc:/shows/2026-27-season/clifford-odets-awake-and-sing",
+      "description": "Manhattan Theatre Club. Begins Dec 15, 2026",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Faydra",
+      "category": "theatre",
+      "date_start": "2027-02-01",
+      "date_end": null,
+      "date_label": "Begins February 2027",
+      "date_precision": "month",
+      "venue_or_platform": "Manhattan Theatre Club",
+      "city": "New York",
+      "source_url": "https://www.manhattantheatreclub.com/shows/2026-27-season/faydra/",
+      "external_id": "mtc:/shows/2026-27-season/faydra",
+      "description": "Manhattan Theatre Club. Begins February 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Montauk",
+      "category": "theatre",
+      "date_start": null,
+      "date_end": null,
+      "date_label": "Begins Spring 2027",
+      "date_precision": "season",
+      "venue_or_platform": "Manhattan Theatre Club",
+      "city": "New York",
+      "source_url": "https://www.manhattantheatreclub.com/shows/2026-27-season/montauk/",
+      "external_id": "mtc:/shows/2026-27-season/montauk",
+      "description": "Manhattan Theatre Club. Begins Spring 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Full Gallop",
+      "category": "theatre",
+      "date_start": "2027-01-01",
+      "date_end": null,
+      "date_label": "Begins January 2027",
+      "date_precision": "month",
+      "venue_or_platform": "Manhattan Theatre Club",
+      "city": "New York",
+      "source_url": "https://www.manhattantheatreclub.com/shows/2026-27-season/full-gallop/",
+      "external_id": "mtc:/shows/2026-27-season/full-gallop",
+      "description": "Manhattan Theatre Club. Begins January 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "The Heart Sellers",
+      "category": "theatre",
+      "date_start": "2027-01-08",
+      "date_end": "2027-02-28",
+      "date_label": "Jan 8 – Feb 28, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "The Robert W. Wilson MCC Theater Space",
+      "city": "New York",
+      "source_url": "https://mcctheater.org/tix/the-heart-sellers/",
+      "external_id": "mcc:/tix/the-heart-sellers",
+      "description": "MCC Theater. Jan 8 – Feb 28, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "What's Eating Gilbert Grape",
+      "category": "theatre",
+      "date_start": "2027-06-01",
+      "date_end": null,
+      "date_label": "Begins June 2027",
+      "date_precision": "month",
+      "venue_or_platform": "The Robert W. Wilson MCC Theater Space",
+      "city": "New York",
+      "source_url": "https://mcctheater.org/tix/wegg/",
+      "external_id": "mcc:/tix/wegg",
+      "description": "MCC Theater. Begins June 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

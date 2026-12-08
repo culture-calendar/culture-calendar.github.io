@@ -9,6 +9,7 @@ hydration, and the per-site HTML parsers).
 from __future__ import annotations
 
 from . import legacy
+from . import theatre_houses
 from .core.config import Source
 from .sources.base import SourcePlugin
 
@@ -43,6 +44,9 @@ _DEDICATED: dict[str, tuple[str, object, bool]] = {
     "abt": ("html", legacy.import_abt, False),
     "summer_city": ("html", legacy.import_summer_city, False),
 }
+# Off-Broadway producing houses and booking venues, read from their own season pages
+# (theatre_houses.py): one generic importer configured per house.
+_DEDICATED.update({h.id: ("html", theatre_houses.importer_for(h), False) for h in theatre_houses.HOUSES})
 
 # Tactic label for the html-catch-all sources (for docs/health/tests clarity).
 _HTML_TACTIC = {
@@ -73,6 +77,7 @@ EXPECTED_ROWS: dict[str, tuple[int, int]] = {
     "ocula": (0, 40), "marian_goodman": (0, 20), "lisson": (0, 20), "tanya_bonakdar": (0, 20),
     "bargemusic": (0, 80), "joyce": (0, 30), "merkin": (0, 160), "alice_tully": (0, 60),
     "jalc": (0, 60), "abt": (0, 40), "summer_city": (0, 150),
+    **{h.id: (0, 40) for h in theatre_houses.HOUSES},
 }
 
 
@@ -112,6 +117,9 @@ BROWSER_CAPTURED: dict[str, "Path"] = {
     "armory": legacy.ARMORY_CAPTURE,
     "met_opera_2026_27": legacy.MET_OPERA_CAPTURE,
     "fondation_lv": legacy.FLV_CACHE,           # /en/programme/a-venir became an Akamai SPA shell, Nov 2026
+    # Off-Broadway houses that 403 every script (Dec 2026): the Public (incl. the Delacorte),
+    # Cherry Lane, Daryl Roth.
+    **{h.id: theatre_houses.CACHE_DIR / f"{h.id}.json" for h in theatre_houses.HOUSES if h.captured},
 }
 BROWSER_CAPTURE_MAX_DAYS = 45
 

@@ -1,0 +1,65 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Finn",
+      "category": "theatre",
+      "date_start": "2026-12-12",
+      "date_end": "2027-01-31",
+      "date_label": "Dec 12, 2026 – Jan 31, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Atlantic Theater Company",
+      "city": "New York",
+      "source_url": "https://atlantictheater.org/production/finn/",
+      "external_id": "atlantic:/production/finn",
+      "description": "Atlantic Theater Company. Dec 12, 2026 – Jan 31, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Too Bad For Her",
+      "category": "theatre",
+      "date_start": "2027-03-18",
+      "date_end": "2027-04-25",
+      "date_label": "Mar 18 – Apr 25, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Atlantic Theater Company",
+      "city": "New York",
+      "source_url": "https://atlantictheater.org/production/too-bad-for-her/",
+      "external_id": "atlantic:/production/too-bad-for-her",
+      "description": "Atlantic Theater Company. Mar 18 – Apr 25, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Old Actress",
+      "category": "theatre",
+      "date_start": "2027-01-09",
+      "date_end": "2027-02-14",
+      "date_label": "Jan 9 – Feb 14, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Atlantic Theater Company",
+      "city": "New York",
+      "source_url": "https://atlantictheater.org/production/old-actress/",
+      "external_id": "atlantic:/production/old-actress",
+      "description": "Atlantic Theater Company. Jan 9 – Feb 14, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "Push",
+      "category": "theatre",
+      "date_start": "2027-05-27",
+      "date_end": "2027-07-03",
+      "date_label": "May 27 – Jul 3, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Atlantic Theater Company",
+      "city": "New York",
+      "source_url": "https://atlantictheater.org/production/push/",
+      "external_id": "atlantic:/production/push",
+      "description": "Atlantic Theater Company. May 27 – Jul 3, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

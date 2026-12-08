@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Pretend it’s Pretend",
+      "category": "theatre",
+      "date_start": "2027-01-26",
+      "date_end": null,
+      "date_label": "Begins Jan 26, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Lincoln Center Theater",
+      "city": "New York",
+      "source_url": "https://www.lct.org/shows/pretend-its-pretend/",
+      "external_id": "lct:/shows/pretend-its-pretend",
+      "description": "Lincoln Center Theater. Begins Jan 26, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Sound of Music",
+      "category": "theatre",
+      "date_start": "2027-03-23",
+      "date_end": null,
+      "date_label": "Begins Mar 23, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Lincoln Center Theater",
+      "city": "New York",
+      "source_url": "https://www.lct.org/shows/the-sound-of-music/",
+      "external_id": "lct:/shows/the-sound-of-music",
+      "description": "Lincoln Center Theater. Begins Mar 23, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "LSD (...just the High Points…) Renovation",
+      "category": "theatre",
+      "date_start": "2027-01-15",
+      "date_end": "2027-02-14",
+      "date_label": "Jan 15 – Feb 14, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "St. Ann's Warehouse",
+      "city": "New York",
+      "source_url": "https://stannswarehouse.org/show/l-s-d-just-the-high-points-renovation/",
+      "external_id": "st_anns:/show/l-s-d-just-the-high-points-renovation",
+      "description": "St. Ann's Warehouse. Jan 15 – Feb 14, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Years",
+      "category": "theatre",
+      "date_start": "2027-03-19",
+      "date_end": "2027-04-03",
+      "date_label": "Mar 19 – Apr 3, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "St. Ann's Warehouse",
+      "city": "New York",
+      "source_url": "https://stannswarehouse.org/show/the-years/",
+      "external_id": "st_anns:/show/the-years",
+      "description": "St. Ann's Warehouse. Mar 19 – Apr 3, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    },
+    {
+      "title": "The Shaughraun",
+      "category": "theatre",
+      "date_start": "2027-04-17",
+      "date_end": "2027-05-16",
+      "date_label": "Apr 17 – May 16, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "St. Ann's Warehouse",
+      "city": "New York",
+      "source_url": "https://stannswarehouse.org/show/the-shaughraun/",
+      "external_id": "st_anns:/show/the-shaughraun",
+      "description": "St. Ann's Warehouse. Apr 17 – May 16, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

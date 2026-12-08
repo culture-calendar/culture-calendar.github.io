@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "Petra",
+      "category": "theatre",
+      "date_start": "2027-02-01",
+      "date_end": null,
+      "date_label": "Begins February 2027",
+      "date_precision": "month",
+      "venue_or_platform": "Vineyard Theatre",
+      "city": "New York",
+      "source_url": "https://vineyardtheatre.org/shows/petra/",
+      "external_id": "vineyard:/shows/petra",
+      "description": "Vineyard Theatre. Begins February 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

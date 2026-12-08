@@ -13,8 +13,9 @@ refreshed by hand through a real browser (Claude-in-Chrome):
 | Park Avenue Armory | Cloudflare bot wall. Hand-maintained items; re-check the current-season page and bump `capturedAt`. | `armory_capture/armory-events.json` |
 | Met Opera | Since Sept 2026 metopera.org serves a JavaScript bot check to every script, home IP included; the season index `/season/2026-27-season/` was also removed (404). | `met_opera_capture/met-opera-season.json` |
 | Fondation Louis Vuitton | Since Nov 2026 `/en/programme/a-venir` (once server-rendered) is the same Akamai SPA shell as the rest of the site; no feed or API. `import_flv` still tries the page and serves the fixture when walled. | `flv_capture/flv-exhibitions.json` |
+| The Public Theater | Cloudflare-walls every script, home IP included; a real browser passes. Covers the Delacorte (Free Shakespeare in the Park). The importer still tries `publictheater.org` and serves the fixture when walled. | `offbroadway_capture/public_theater.json` |
 
-**Cadence and alerting.** These six are refreshed in the monthly Claude-in-Chrome session (first
+**Cadence and alerting.** These seven are refreshed in the monthly Claude-in-Chrome session (first
 Saturday). `registry.BROWSER_CAPTURED` lists them; if any fixture's `capturedAt` is more than 45
 days old, the weekly GitHub run opens a `refresh-alert` issue. Sources that only refuse GitHub's
 runners are refreshed unattended by the Sunday Mac job instead (`tools/README-mac-refresh.md`).
@@ -113,6 +114,22 @@ Vuitton"`, `city: "Paris"`, `source_url` = `external_id` = the card's `/en/event
 query string), `description: "Fondation Louis Vuitton, Paris"`, `importance_score: 15`. Shows
 already open can stay; the importer drops past openings. If nothing new is announced, bump
 `capturedAt`.
+
+### The Public Theater — `https://publictheater.org/`
+The homepage and `/your-2627-season/` (next year `/your-2728-season/`) link every production as
+`/productions/season/<2627|ptp>/[<series>/]<slug>/`; Shakespeare in the Park shows are under
+`…/sftc/`. In the browser, fetch each production page and read the run stated under the title
+("February 18, 2027 - March 14, 2027", or "Spring 2027" for an unscheduled one). Skip forums,
+readings, family one-offs and shows already running. Write
+`offbroadway_capture/public_theater.json` as `{capturedAt, items:[...]}`, each item shaped like
+`theatre_houses._item()` output: `title`, `category: "theatre"`, `date_start`/`date_end` (ISO, or
+null for a season), `date_label` ("Feb 18 – Mar 14, 2027" / "Spring 2027"), `date_precision`
+(`exact` or `season`), `venue_or_platform` ("The Public Theater", or "Delacorte Theater (Free
+Shakespeare in the Park)"), `city: "New York"`, `source_url`, `external_id`
+(`public_theater:/productions/season/…` without the trailing slash), `description`,
+`importance_score: 13`. Easiest: list (title, path, run text, venue) and build the items with
+`theatre_houses.parse_run` + `_item`, as the Dec 8, 2026 capture did. Once the summer's
+Delacorte dates are posted, replace the "Summer 2027" runs with them.
 
 ### When Cloudflare asks for a human
 Ocula sometimes holds the tab on "Just a moment..." with a "verify you are human" checkbox.

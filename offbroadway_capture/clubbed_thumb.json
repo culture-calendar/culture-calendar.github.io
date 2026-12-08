@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "The Family Dog",
+      "category": "theatre",
+      "date_start": "2027-02-09",
+      "date_end": "2027-03-06",
+      "date_label": "Feb 9 – Mar 6, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Clubbed Thumb",
+      "city": "New York",
+      "source_url": "https://www.clubbedthumb.org/the-family-dog-2027/",
+      "external_id": "clubbed_thumb:/the-family-dog-2027",
+      "description": "Clubbed Thumb. Feb 9 – Mar 6, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}
