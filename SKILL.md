@@ -196,6 +196,16 @@ shows), so `cultural_calendar/theatre_houses.py` reads 33 houses directly:
   readings, classes, showcases…), and anything starting before today + `lead_days`. TFANA and
   the New Group state the *remaining* run of a show in previews, so they use `lead_days=7`.
   City Center routes dance bookings (`dance` regex) to category `ballet`.
+- **Credits** (`theatre_credits.extract_house_credits`, Dec 2026). House rows used to carry no
+  credit line at all. The show page's own byline is read first — the credit labels right after
+  the title ("Faydra by Sarah Ruhl directed by Les Waters with April Matthis, …", ALL CAPS
+  bylines, "Written and directed by", several authors) — then a label-first grid ("Playwright
+  Eugène Ionesco … Director Diane Paulus"), then labelled prose, only from the top of the page
+  and only for empty roles. Bios ("Talene Monahon (Playwright) is …") cut the page off: a bio's
+  "directed by David Cromer" is another show. Precision over recall — sponsors, producers,
+  "based on the book by", prose cast and award honorifics are refused, and an unpunctuated
+  run of four capitalised words yields nothing rather than a merged name. Credits ride in the
+  cache JSON with the row, so they appear as each house's cache is next refreshed.
 - **Dedupe.** `dedupe_theatre` has a second pass: contained titles ("Clubbed Thumb's The Family
   Dog" vs "The Family Dog") starting within 60 days of each other — or either undated — are one
   production, and the better-ranked source wins (aggregators outrank houses: they carry opening

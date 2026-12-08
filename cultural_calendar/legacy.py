@@ -4246,10 +4246,19 @@ def format_credits(people_json: str | None) -> str:
         if not name or role == "Artist":
             continue
         by_role.setdefault(role, []).append(name)
+    # One person who writes and directs reads "Written and directed by X", not "Directed by X ·
+    # Written by X" (house pages: Feast of Rabbits, The Years).
+    merged = None
+    for writer_role in ("Writer", "Playwright"):
+        if by_role.get(writer_role) and by_role.get(writer_role) == by_role.get("Director"):
+            merged = writer_role
     segments = []
     for role in CREDIT_ROLE_ORDER:
         names = by_role.get(role)
-        if not names:
+        if not names or role == merged:
+            continue
+        if merged and role == "Director":
+            segments.append(f"Written and directed by {', '.join(names[:2])}")
             continue
         cap = 3 if role == "Cast" else 2
         shown = ", ".join(names[:cap])

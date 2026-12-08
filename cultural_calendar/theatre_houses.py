@@ -29,6 +29,7 @@ from urllib.parse import urljoin, urlparse
 
 from . import legacy as L
 from .core.config import ROOT, MONTH_RE, Source
+from .theatre_credits import extract_house_credits
 
 CACHE_DIR = ROOT / "offbroadway_capture"
 
@@ -383,6 +384,14 @@ def _item(house: House, title: str, url: str, run: dict[str, Any]) -> dict[str, 
     }
 
 
+def _credit(item: dict[str, Any], text: str, title: str) -> None:
+    """Playwright / director / leads from the show page, as Playbill rows carry them. Rides in
+    the cache JSON with the row, so a cache-held show keeps its credits."""
+    people = extract_house_credits(text, title)
+    if people:
+        item["people"] = people
+
+
 def parse_house_pages(house: House, source: Source, text: str) -> list[dict[str, Any]]:
     listings = [(source.url, text)]
     for url in house.extra:
@@ -405,10 +414,12 @@ def parse_house_pages(house: House, source: Source, text: str) -> list[dict[str,
         if not page:
             continue
         title = clean_title(_page_title(page), house)
-        run = run_after_title(_page_text(page), title)
+        text = _page_text(page)
+        run = run_after_title(text, title)
         item = _item(house, title, url, run) if run else None
         if item and L.normalized_dedupe_title(title) not in seen:
             seen.add(L.normalized_dedupe_title(title))
+            _credit(item, text, title)
             items.append(item)
     return items
 
@@ -428,6 +439,7 @@ def parse_house_wp(house: House, source: Source, text: str) -> list[dict[str, An
                 item = _item(house, title, page.get("link", ""), run)
                 if item and item["external_id"] not in seen:
                     seen.add(item["external_id"])
+                    _credit(item, body, title)
                     items.append(item)
                 break
     return items
