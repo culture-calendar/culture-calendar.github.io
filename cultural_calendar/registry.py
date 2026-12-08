@@ -105,6 +105,7 @@ MAC_REFRESHED: dict[str, "Path"] = {
     "serpentine": legacy.SERPENTINE_CAPTURE,
     "merkin": legacy.MERKIN_CACHE,          # GitHub runners refused since Nov 2026; home IP fine
     "bargemusic": legacy.BARGEMUSIC_CACHE,  # GitHub runners refused since Nov 24, 2026; home IP fine
+    "signature": theatre_houses.CACHE_DIR / "signature.json",  # GitHub runners refused from day one (Dec 2026)
 }
 MAC_REFRESH_MAX_DAYS = 15
 
@@ -117,8 +118,7 @@ BROWSER_CAPTURED: dict[str, "Path"] = {
     "armory": legacy.ARMORY_CAPTURE,
     "met_opera_2026_27": legacy.MET_OPERA_CAPTURE,
     "fondation_lv": legacy.FLV_CACHE,           # /en/programme/a-venir became an Akamai SPA shell, Nov 2026
-    # Off-Broadway houses that 403 every script (Dec 2026): the Public (incl. the Delacorte),
-    # Cherry Lane, Daryl Roth.
+    # Off-Broadway houses that 403 every script (Dec 2026): the Public (incl. the Delacorte).
     **{h.id: theatre_houses.CACHE_DIR / f"{h.id}.json" for h in theatre_houses.HOUSES if h.captured},
 }
 BROWSER_CAPTURE_MAX_DAYS = 45

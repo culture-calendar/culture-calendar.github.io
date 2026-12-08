@@ -291,7 +291,7 @@ Two lanes, NYC-first / nationally-notable, never a firehose. The render splits t
   - `bargemusic` — Bargemusic via its WordPress **Tribe Events** REST API (`json_api`,
     scriptable, but GitHub's runners are refused since Nov 2026, so it is `MAC_REFRESHED`).
   - `merkin` — Merkin Hall / Kaufman Music Center. Parse the **paginated buy-tickets list**
-    record-by-record (`/mch/buy-tickets/`, then `/mch/buy-tickets-default/P20`,`/P40`… until a
+    record-by-record (`/mch/buy-tickets-default/` — the old `/mch/buy-tickets/` 404s to scripts since Dec 2026 — then `/P20`,`/P40`… until a
     page is empty or past the horizon), dates inline per `<div class="event">`. **Filtered to
     Kaufman-presented** (presenter contains "Kaufman Music Center", incl. co-presentations) —
     Merkin's calendar is mostly external rentals, dropped (same call as Carnegie's Weill).

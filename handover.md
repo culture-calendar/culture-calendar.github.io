@@ -21,8 +21,12 @@ of houses not covered (and why) are in SKILL.md → Theatre. The new sources add
 to a full run. Tests: `tests/test_theatre_houses.py`; 99 pass.
 
 ### Open items (Dec 8)
-- Watch the first weekly GitHub run for houses that refuse GitHub's runners (status "stale",
-  "fetch blocked"). If one works from home, add it to `MAC_REFRESHED`.
+- First GitHub run (Dec 8): 31 of 32 houses fetched from the runners. Signature Theatre was
+  refused, so it joined `MAC_REFRESHED` (the Sunday Mac job commits `offbroadway_capture/` too).
+- **Merkin was a site change, not the Mac.** Its first-page URL `/mch/buy-tickets/` now returns 404
+  to scripts (the homepage still links it), so every machine failed and the cache aged to 23 days.
+  The source now starts at `/mch/buy-tickets-default/`, which the parser already used for page 2
+  on. Refreshed from Tribeca Dec 8: 43 entries.
 - Daryl Roth and the New Group returned "0 upcoming" on Dec 8 (quiet, not broken).
 - Shakespeare in the Park 2027 is listed as "Summer 2027" until the Public posts dates.
 

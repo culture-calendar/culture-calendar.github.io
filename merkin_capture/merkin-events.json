@@ -1,48 +1,6 @@
 {
-  "capturedAt": "2026-11-15",
+  "capturedAt": "2026-12-08",
   "items": [
-    {
-      "title": "Broadway Close Up: Bound for Broadway",
-      "category": "music",
-      "date_start": "2026-11-16",
-      "date_label": "Nov 16, 2026",
-      "date_precision": "exact",
-      "venue_or_platform": "Merkin Hall",
-      "city": "New York",
-      "source_url": "https://www.kaufmanmusiccenter.org/mch/event/bound-for-broadway-2026",
-      "external_id": "merkin:/mch/event/bound-for-broadway-2026",
-      "description": "KAUFMAN MUSIC CENTER PRESENTS · Merkin Hall, Kaufman Music Center",
-      "importance_score": 14,
-      "_misses": 0
-    },
-    {
-      "title": "The Hands Free & Dance Heginbotham: The Party Scene",
-      "category": "music",
-      "date_start": "2026-11-21",
-      "date_label": "Nov 21, 2026",
-      "date_precision": "exact",
-      "venue_or_platform": "Merkin Hall",
-      "city": "New York",
-      "source_url": "https://www.kaufmanmusiccenter.org/mch/event/john-heginbotham-the-hands-free-the-party-scene",
-      "external_id": "merkin:/mch/event/john-heginbotham-the-hands-free-the-party-scene",
-      "description": "Kaufman Music Center & the John J. Cali School of Music · Merkin Hall, Kaufman Music Center",
-      "importance_score": 14,
-      "_misses": 0
-    },
-    {
-      "title": "Broadway Close Up: Broadway in the 50’s",
-      "category": "music",
-      "date_start": "2026-12-07",
-      "date_label": "Dec 7, 2026",
-      "date_precision": "exact",
-      "venue_or_platform": "Merkin Hall",
-      "city": "New York",
-      "source_url": "https://www.kaufmanmusiccenter.org/mch/event/i-could-have-danced-all-night-broadway-in-the-50s",
-      "external_id": "merkin:/mch/event/i-could-have-danced-all-night-broadway-in-the-50s",
-      "description": "KAUFMAN MUSIC CENTER PRESENTS · Merkin Hall, Kaufman Music Center",
-      "importance_score": 14,
-      "_misses": 0
-    },
     {
       "title": "William Suh, cello",
       "category": "music",
@@ -208,6 +166,20 @@
       "source_url": "https://www.kaufmanmusiccenter.org/mch/event/new-york-festival-of-song-united-we-stand",
       "external_id": "merkin:/mch/event/new-york-festival-of-song-united-we-stand",
       "description": "Kaufman Music Center & NYFOS Co-present · Merkin Hall, Kaufman Music Center",
+      "importance_score": 14,
+      "_misses": 0
+    },
+    {
+      "title": "Lucy Moses School Faculty in Concert",
+      "category": "music",
+      "date_start": "2027-02-11",
+      "date_label": "Feb 11, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "Merkin Hall",
+      "city": "New York",
+      "source_url": "https://www.kaufmanmusiccenter.org/mch/event/lucy-moses-school-faculty-in-concert-2027",
+      "external_id": "merkin:/mch/event/lucy-moses-school-faculty-in-concert-2027",
+      "description": "KAUFMAN MUSIC CENTER PRESENTS · Merkin Hall, Kaufman Music Center",
       "importance_score": 14,
       "_misses": 0
     },
