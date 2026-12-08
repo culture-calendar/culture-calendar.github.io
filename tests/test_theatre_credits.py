@@ -103,3 +103,13 @@ def test_first_names_that_look_like_awards_survive():
     assert _line(text, "Angels in America") == [("Playwright", "Tony Kushner"), ("Director", "Tony Shalhoub")]
     assert _line("Too Bad For Her A New Play by Clare Barron directed by Anne Kauffman", "Too Bad For Her") == [
         ("Playwright", "Clare Barron"), ("Director", "Anne Kauffman")]
+
+
+def test_window_edge_does_not_clip_a_word_into_a_name():
+    filler = "x " * 150
+    text = (f"Let 'Em Eat Cake {filler[:60]}Book by George S. Kaufman and Morrie Ryskind Featuring The "
+            "Encores! Orchestra")
+    # Put the window's edge inside "Featuring": the name must still end at "Ryskind".
+    edge = len(text) - len("eaturing The Encores! Orchestra") - len("Let 'Em Eat Cake")
+    line = [(p["role"], p["name"]) for p in extract_house_credits(text, "Let 'Em Eat Cake", span=edge)]
+    assert ("Writer", "Morrie Ryskind") in line

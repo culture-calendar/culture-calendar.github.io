@@ -294,7 +294,9 @@ def _head(text: str, title: str, span: int = 1800) -> str:
     """The top of the page: everything before the show's first title mention (HERE prints the
     credits above a title set as an image) plus `span` after it, cut where the bios begin."""
     starts = [m.start() for key in _title_keys(title) for m in re.finditer(re.escape(key), text, re.I)]
-    head = text[:(min(starts) if starts else 0) + span]
+    cut = (min(starts) if starts else 0) + span
+    space = text.find(" ", cut)
+    head = text[:space if space != -1 else len(text)]
     bio = _BIO.search(head)
     return head[:bio.start()] if bio else head
 
@@ -311,7 +313,9 @@ def extract_house_credits(text: str, title: str, span: int = 420) -> list[dict[s
     seen: set[tuple[str, str]] = set()
     for key in _title_keys(title):
         for m in re.finditer(re.escape(key), text, re.I):
-            window = text[m.start():m.end() + span]
+            cut = m.end() + span
+            space = text.find(" ", cut)
+            window = text[m.start():space if space != -1 else len(text)]   # never cut a word
             bio = _BIO.search(window)
             window = window[:bio.start()] if bio else window
             first = _LABEL_RE.search(window, m.end() - m.start())
