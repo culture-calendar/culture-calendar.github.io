@@ -22,7 +22,9 @@ to a full run. Tests: `tests/test_theatre_houses.py`; 99 pass.
 
 ### Open items (Dec 8)
 - First GitHub run (Dec 8): 31 of 32 houses fetched from the runners. Signature Theatre was
-  refused, so it joined `MAC_REFRESHED` (the Sunday Mac job commits `offbroadway_capture/` too).
+  refused, so it joined `MAC_REFRESHED`; Daryl Roth followed after the second run refused it.
+  Quiet houses with nothing upcoming need a cache file (even `items: []`) or their age can't be
+  judged — `new_group.json` and `daryl_roth.json` were seeded empty for that reason (the Sunday Mac job commits `offbroadway_capture/` too).
 - **Merkin was a site change, not the Mac.** Its first-page URL `/mch/buy-tickets/` now returns 404
   to scripts (the homepage still links it), so every machine failed and the cache aged to 23 days.
   The source now starts at `/mch/buy-tickets-default/`, which the parser already used for page 2

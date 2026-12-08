@@ -106,6 +106,7 @@ MAC_REFRESHED: dict[str, "Path"] = {
     "merkin": legacy.MERKIN_CACHE,          # GitHub runners refused since Nov 2026; home IP fine
     "bargemusic": legacy.BARGEMUSIC_CACHE,  # GitHub runners refused since Nov 24, 2026; home IP fine
     "signature": theatre_houses.CACHE_DIR / "signature.json",  # GitHub runners refused from day one (Dec 2026)
+    "daryl_roth": theatre_houses.CACHE_DIR / "daryl_roth.json",  # GitHub runners refused intermittently (Dec 2026)
 }
 MAC_REFRESH_MAX_DAYS = 15
 
