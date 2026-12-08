@@ -289,6 +289,14 @@
     "enabled": true
   },
   {
+    "id": "the_flea",
+    "name": "The Flea",
+    "category": "theatre",
+    "type": "html",
+    "url": "https://core.service.elfsight.com/p/boot/?page=https%3A%2F%2Ftheflea.org%2Fcalendar&w=a701e8dc-067c-42f6-a17e-a8bceeecb270",
+    "enabled": true
+  },
+  {
     "id": "public_theater",
     "name": "The Public Theater",
     "category": "theatre",

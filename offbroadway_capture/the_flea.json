@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-12-08",
+  "items": [
+    {
+      "title": "The Master's Tools",
+      "category": "theatre",
+      "date_start": "2027-01-08",
+      "date_end": "2027-01-31",
+      "date_label": "Jan 8 – 31, 2027",
+      "date_precision": "exact",
+      "venue_or_platform": "The Flea",
+      "city": "New York",
+      "source_url": "https://theflea.org/calendar",
+      "external_id": "the_flea:c88a9daa-36ef-4aaa-bcaa-a13b94dca9c8",
+      "description": "The Flea. Jan 8 – 31, 2027",
+      "importance_score": 13,
+      "_misses": 0
+    }
+  ]
+}

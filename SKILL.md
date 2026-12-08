@@ -175,7 +175,7 @@ The Book of Mormon, Operation Mincemeat, Titaníque, …) is only a backstop.
 only lists about two months ahead (Dec 2026: eight shows, the last opening Feb 2), so a show
 announced for late winter or spring — Man to Man at the Lortel — never reached the calendar.
 No dated aggregator exists (offbroadway.com is a poster reel; BroadwayWorld is news plus running
-shows), so `cultural_calendar/theatre_houses.py` reads 32 houses directly:
+shows), so `cultural_calendar/theatre_houses.py` reads 33 houses directly:
 
 - **One generic importer, one `House` entry per venue.** `mode="pages"` fetches the house's
   season/listing page (plus `extra` pages and linked `season` pages one level down), follows
@@ -183,7 +183,11 @@ shows), so `cultural_calendar/theatre_houses.py` reads 32 houses directly:
   the house name, bylines, trailing dates, ALL CAPS) and reads the run stated just after the
   title (`run_after_title` → `parse_run`). `mode="wp"` (the Lortel) reads the WordPress pages
   feed and keeps a page only when its run is followed by `venue_after` ("Lucille Lortel
-  Theatre"), which leaves out streaming readings.
+  Theatre"), which leaves out streaming readings. `mode="elfsight"` (The Flea) reads the boot
+  feed of the Elfsight calendar widget on its Squarespace calendar page — the page itself looks
+  empty to a script, which is why The Flea was first wrongly listed as having nothing upcoming.
+  The Flea's own and resident-company productions are kept; guest bookings only if they run a
+  week or more.
 - **`parse_run`** knows "Feb 21 – Apr 18, 2027", "December 1-15, 2026", "Jan 13-24, ’27",
   Signature's "02.16.27–03.28.27", year-less ranges (nearest year; a guessed-year run over 180
   days is distrusted, any run over 400 days rejected), "Performances/Previews begin <date | Month
@@ -204,7 +208,7 @@ shows), so `cultural_calendar/theatre_houses.py` reads 32 houses directly:
 - **Covered elsewhere:** the Mitzi Newhouse (via LCT), City Center Stage II (via MTC and City
   Center), Park Avenue Armory, PAC NYC and BAM (their own sources).
 - **Not covered, and why (Dec 2026):** Minetta Lane (no listing of its own; Audible's theater
-  page lists nothing), The Flea (its calendar lists nothing upcoming), Rattlestick (renovating),
+  page lists nothing), Rattlestick (renovating),
   Astor Place (Blue Man only — an open run), Westside, New World Stages and the SoHo Playhouse
   (commercial running shows, which Playbill covers), and La MaMa, the Kitchen, Keen, York,
   Japan Society and the Bushwick Starr (not added: small, JavaScript-only or mostly

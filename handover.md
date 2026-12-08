@@ -29,6 +29,10 @@ to a full run. Tests: `tests/test_theatre_houses.py`; 99 pass.
   to scripts (the homepage still links it), so every machine failed and the cache aged to 23 days.
   The source now starts at `/mch/buy-tickets-default/`, which the parser already used for page 2
   on. Refreshed from Tribeca Dec 8: 43 entries.
+- **The Flea added (Dec 8, later).** Its calendar is an Elfsight widget that fills in after the
+  page loads, so a script sees an empty page; I had wrongly listed it as having nothing upcoming.
+  `mode="elfsight"` reads the widget's JSON feed. Lesson: before declaring a house empty, check
+  for a calendar widget (Elfsight, Tockify, Google Calendar) and read its feed.
 - Daryl Roth and the New Group returned "0 upcoming" on Dec 8 (quiet, not broken).
 - Shakespeare in the Park 2027 is listed as "Summer 2027" until the Public posts dates.
 

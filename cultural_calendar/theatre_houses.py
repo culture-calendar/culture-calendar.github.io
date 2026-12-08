@@ -43,7 +43,7 @@ class House:
     season: str | None = None         # season pages linked from a listing: followed one level
     aliases: tuple[str, ...] = ()     # house names as they appear in page titles ("NYTW")
     venue: str | None = None
-    mode: str = "pages"               # "pages" | "wp" (WordPress pages feed)
+    mode: str = "pages"               # "pages" | "wp" (WordPress pages feed) | "elfsight" (calendar widget feed)
     venue_after: str | None = None    # wp mode: a run must be followed by this venue
     must_contain: tuple[str, ...] = ()
     # Ticketing pages that state the REMAINING run ("When December 8 – 13" mid-run): demand a
@@ -131,6 +131,12 @@ HOUSES: tuple[House, ...] = (
     # Bot-walled to every script (Cloudflare 403, home IP included): the importer still tries,
     # then serves the fixture, which the monthly Claude-in-Chrome session refreshes
     # (capture/README.md). Covers the Delacorte (Shakespeare in the Park).
+    # Squarespace site whose calendar is an Elfsight widget filled in by script; its boot feed is
+    # plain JSON. `link` is unused here (the feed is the listing).
+    House("the_flea", "The Flea",
+          "https://core.service.elfsight.com/p/boot/?page=https%3A%2F%2Ftheflea.org%2Fcalendar"
+          "&w=a701e8dc-067c-42f6-a17e-a8bceeecb270",
+          link="", mode="elfsight", must_contain=('"events"',)),
     House("public_theater", "The Public Theater", "https://publictheater.org/",
           link=r"^/productions/season/(?:\d{4}|ptp)/(?:[a-z]+/)?[a-z0-9-]+/$",
           aliases=("The Public",), captured=True),
@@ -427,9 +433,45 @@ def parse_house_wp(house: House, source: Source, text: str) -> list[dict[str, An
     return items
 
 
+# A guest booking (rental) shorter than this is a one-off event, not a production worth a row.
+_GUEST_MIN_DAYS = 7
+
+
+def parse_house_elfsight(house: House, source: Source, text: str) -> list[dict[str, Any]]:
+    """Elfsight event-calendar feed (The Flea). The house's own and resident-company productions
+    are kept; guest bookings only when they run a week or more (most are a night or a weekend)."""
+    import json
+    widgets = json.loads(text)["data"]["widgets"]
+    settings = next(iter(widgets.values()))["data"]["settings"]
+    types = {t["id"]: t["name"] for t in settings.get("eventTypes", [])}
+    items, seen = [], set()
+    for ev in settings.get("events", []):
+        kinds = " ".join(types.get(t, "") for t in ev.get("eventType", [])).upper()
+        try:
+            start = dt.date.fromisoformat(ev["start"]["date"])
+            end = dt.date.fromisoformat((ev.get("end") or ev["start"])["date"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        own = "PRODUCTION" in kinds and "GUEST" not in kinds
+        if not own and (end - start).days + 1 < _GUEST_MIN_DAYS:
+            continue
+        title = clean_title(ev.get("name", ""), house)
+        title = re.sub(r"\s*•.*$", "", title)        # "The Worthy • Juneteenth": the series tag
+        run = {"start": start, "end": end, "precision": "exact", "kind": "range",
+               "label": run_label(start, end)}
+        item = _item(house, title, "https://theflea.org/calendar", run)
+        if item and ev.get("id") and ev["id"] not in seen:
+            seen.add(ev["id"])
+            item["external_id"] = f"{house.id}:{ev['id']}"
+            if not own:
+                item["description"] = f"Guest production at {house.name}. {item['date_label']}"
+            items.append(item)
+    return items
+
+
 def parser_for(house: House):
     def parse(source: Source, text: str) -> list[dict[str, Any]]:
-        fn = parse_house_wp if house.mode == "wp" else parse_house_pages
+        fn = {"wp": parse_house_wp, "elfsight": parse_house_elfsight}.get(house.mode, parse_house_pages)
         return fn(house, source, text)
     return parse
 

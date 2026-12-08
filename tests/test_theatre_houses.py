@@ -128,3 +128,24 @@ def test_dedupe_merges_aggregator_and_house_but_keeps_two_hamlets(monkeypatch, t
     rows = sorted((r["source_id"], r["title"]) for r in conn.execute("select source_id, title from items"))
     assert rows == [("csc", "Hamlet"), ("nytw", "Montauk"), ("playbill_offbroadway", "The Family Dog"),
                     ("tfana", "Hamlet")]
+
+
+def test_flea_elfsight_feed_keeps_house_shows_and_long_guest_runs(monkeypatch):
+    _today(monkeypatch)
+    house = T.BY_ID["the_flea"]
+    ev = lambda i, name, s, e, t: {"id": i, "name": name, "start": {"date": s}, "end": {"date": e},  # noqa: E731
+                                     "eventType": [t]}
+    feed = json.dumps({"data": {"widgets": {"w": {"data": {"settings": {
+        "eventTypes": [{"id": "own", "name": "THE FLEA PRODUCTION"}, {"id": "guest", "name": "GUEST PRODUCTION"},
+                       {"id": "res", "name": "RESIDENT COMPANY PRODUCTION - TRIBE"}],
+        "events": [
+            ev("1", "The Master's Tools", "2027-01-08", "2027-01-31", "own"),
+            ev("2", "Jubilee 250", "2026-12-10", "2026-12-12", "guest"),          # a weekend rental
+            ev("3", "Julius Caesar", "2027-02-09", "2027-02-26", "guest"),        # a real guest run
+            ev("4", "Black Velvet", "2027-03-04", "2027-03-06", "res"),           # resident company
+            ev("5", "Beyond the Stardust", "2026-09-10", "2026-10-28", "own"),    # past
+        ]}}}}}})
+    src = Source(id="the_flea", name=house.name, category="theatre", type="html", url=house.url)
+    got = [(i["title"], i["date_start"]) for i in T.parse_house_elfsight(house, src, feed)]
+    assert got == [("The Master's Tools", "2027-01-08"), ("Julius Caesar", "2027-02-09"),
+                   ("Black Velvet", "2027-03-04")]
