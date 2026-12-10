@@ -113,3 +113,16 @@ def test_window_edge_does_not_clip_a_word_into_a_name():
     edge = len(text) - len("eaturing The Encores! Orchestra") - len("Let 'Em Eat Cake")
     line = [(p["role"], p["name"]) for p in extract_house_credits(text, "Let 'Em Eat Cake", span=edge)]
     assert ("Writer", "Morrie Ryskind") in line
+
+
+def test_schedule_words_suffixes_and_companies():
+    # Shapes that misread on the first live refresh (LCT, Vineyard, TFANA, Soho Rep, Transport Group).
+    assert _line("Petra Directed by Tina Satter Begins March 3, 2027", "Petra") == [("Director", "Tina Satter")]
+    assert ("Director", "Arin Arbus") in _line(
+        "King Lear By William Shakespeare Directed by Arin Arbus When February 28", "King Lear")
+    assert ("Director", "Jack Cummings III") in _line(
+        "Beautiful Jolie Gabor Directed by Jack Cummings III", "Beautiful Jolie Gabor")
+    assert _line("Horsegirl & Cowdaddy by DJ Hills directed by Adil Mansoor", "Horsegirl & Cowdaddy") == [
+        ("Playwright", "DJ Hills"), ("Director", "Adil Mansoor")]
+    assert ("Cast", "Signal Producing") not in _line(
+        "Feast for the Dead by Madeline Easley directed by Tara Moses with Signal Producing", "Feast for the Dead")

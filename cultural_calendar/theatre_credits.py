@@ -88,15 +88,22 @@ _STOP = {
     "Props", "Dramaturg", "Casting", "Stage", "Manager", "Associate", "Assistant", "Press",
     "Photo", "Photos", "Photography", "Musical", "Original", "Story", "Concept", "Conceived",
     "Inspired", "Special", "Thanks", "Support", "Supported", "Sponsored",
+    # Schedule words that follow a credit on a ticketing page: "Directed by Tina Satter Begins
+    # March 3", "Directed by Arin Arbus When February 28".
+    "Begins", "Begin", "Opens", "Opening", "Starts", "Runs", "When", "Where", "Through", "Until",
+    "Dates", "Showtimes", "Schedule", "Info", "Information", "Location", "Venue", "Price", "Prices",
 }
 _MONTH_TOKEN = re.compile(rf"^(?:{MONTH_RE})\.?,?$", re.I)
 # A capture containing one of these is an institution or an award, not a person. ("Tony" alone
 # is a first name: "Tony Award" goes out on "Award", "Tony Kushner" stays.)
 _JUNK = re.compile(r"\b(?:Awards?|Prize|Pulitzer|Obie|Fellow|Theat(?:er|re)|Company|"
                    r"Productions?|LLC|Inc|Festival|Ensemble|Group|Studios?|Foundation|Fund|Center|"
-                   r"Centre|University|College|Season|Series|Rep|Repertory)\b")
+                   r"Centre|University|College|Season|Series|Rep|Repertory|Producing|Producers|Collective|"
+                   r"Projects?|Players|Orchestra|Band|Records|Media|Pictures|Entertainment|Arts)\b")
 _TOKEN = re.compile(r"[^\s,;:!?()\[\]\"“”/|·•–—]+")
 _INITIAL = re.compile(r"^[A-Z]\.(?:[A-Z]\.)*$")
+_SHORT_CAPS = re.compile(r"^[A-Z]{2,3}$")
+_ROMAN = re.compile(r"^(?:II|III|IV|VI|VII|VIII|Jr|Sr)$")
 
 
 def _caps(word: str) -> bool:
@@ -141,7 +148,9 @@ def _name_at(text: str, pos: int) -> tuple[str | None, int]:
             break
         if _caps(word) and word.upper() in {s.upper() for s in _STOP}:
             break
-        initial = bool(_INITIAL.match(raw))
+        # "DJ Hills", "Jack Cummings III", "EVA STEINMETZ": a two- or three-letter capitals token
+        # rides along like an initial (doesn't count, doesn't set the name's case).
+        initial = bool(_INITIAL.match(raw)) or bool(_SHORT_CAPS.match(word))
         if not initial and full == 3:
             return None, pos
         if not initial:
@@ -156,9 +165,10 @@ def _name_at(text: str, pos: int) -> tuple[str | None, int]:
             break
     while words and words[-1] in _PARTICLES:
         words.pop()
-    if not words or (len(words) == 1 and not caps_name):
+    if not words or full == 0 or (len(words) == 1 and not caps_name):
         return None, pos
-    name = " ".join(_title_case(w) for w in words)
+    name = " ".join(w if (_ROMAN.match(w) or (_SHORT_CAPS.match(w) and not caps_name)) else _title_case(w)
+                    for w in words)
     if _JUNK.search(name):
         return None, pos
     return name, end
